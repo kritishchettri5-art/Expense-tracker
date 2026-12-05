@@ -20,7 +20,7 @@ const Dashboard = () => {
       </h1>
 
       <div className="flex items-start gap-8 mx-8 mt-10">
-        <Balance />
+        <Balance transactions={transactions} />
         <Transactionhistory transactions={transactions} />
       </div>
 
