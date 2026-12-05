@@ -19,7 +19,7 @@ const Addtransaction = ({ onAddTransaction }) => {
             type: type,
         }
         onAddTransaction(transaction);
-        
+
         setDescription("");
         setAmount("");
         setDate("");

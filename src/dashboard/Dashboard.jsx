@@ -1,11 +1,11 @@
 import React from 'react'
 import Addtransaction from './Addtransaction'
 import Balance from './Balance'
-import Transaction from './Transactionhistory'
 import { useState } from 'react'
+import Transactionhistory from './Transactionhistory'
 
 const Dashboard = () => {
-  const [transaction, setTransaction] = useState([]);
+  const [transactions, setTransactions] = useState([]);
 
   const addtransaction = (newTransaction) => {
     setTransactions((previousTransactions) => [
@@ -21,7 +21,7 @@ const Dashboard = () => {
 
       <div className="flex items-start gap-8 mx-8 mt-10">
         <Balance />
-        <Transaction />
+        <Transactionhistory transactions={transactions} />
       </div>
 
       <Addtransaction onAddTransaction={addtransaction} />

@@ -1,13 +1,34 @@
 import React from 'react'
 
-const Transactionhistory = () => {
+const Transactionhistory = ({ transactions }) => {
   return (
     <div>
-      <nav className="bg-blue-500 rounded-md text-white p-6 w-80 shrink-0">
-        <h2>Transaction history</h2>
-        <h3>All</h3>
-        <h3>Income</h3>
-        <h3>Expenses</h3>
+      <nav className="bg-blue-500 rounded-md text-white p-6 w-120 shrink-0">
+        <table>
+          <thead>
+            <tr>
+              <th>Description</th>
+              <th>Amount</th>
+              <th>Date</th>
+              <th>Category</th>
+              <th>Type</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            {transactions.map((trans) => {
+              return (
+                <tr key={trans.id}>
+                  <td>{trans.description}</td>
+                  <td>{trans.amount}</td>
+                  <td>{trans.date}</td>
+                  <td>{trans.category}</td>
+                  <td>{trans.type}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
       </nav>
     </div>
   )
