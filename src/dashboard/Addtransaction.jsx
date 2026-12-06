@@ -4,7 +4,7 @@ const Addtransaction = ({ onAddTransaction }) => {
     const [description, setDescription] = useState("");
     const [amount, setAmount] = useState("");
     const [date, setDate] = useState("");
-    const [category, setCategory] = useState("food");
+    const [category, setCategory] = useState("food and kitchen");
     const [type, setType] = useState("expense");
 
     const handleSubmit = (e) => {
